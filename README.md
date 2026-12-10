@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=170&section=header&text=Santosh%20Kumar%20Sah&fontSize=36&fontColor=ffffff&fontAlignY=36&desc=QA%20Automation%20Test%20Engineer%20%7C%20SDET&descSize=15&descAlignY=57&animation=fadeIn" alt="Santosh Kumar Sah - QA Automation Test Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=170&section=header&text=Santosh%20Kumar%20Sah&fontSize=36&fontColor=ffffff&fontAlignY=36&desc=QA%20Automation%20Test%20Engineer%20%7C%20SDET&descSize=15&descAlignY=57&animation=fadeIn" alt="Santosh sdsdsdssKumar Sah - QA Automation Test Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile;I+automate+tests+so+releases+stay+reliable;Selenium+%7C+Java+%7C+Postman+%7C+Jenkins" alt="Typing intro" />
 
@@ -45,12 +45,10 @@ I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual check
 
 <div align="center">
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santoshkrsah&theme=tokyonight" alt="Contribution overview" />
+<img width="99.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santoshkrsah&theme=tokyonight" alt="Contribution overview" />
 
 <p align="center">
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santoshkrsah&theme=tokyonight" alt="GitHub stats" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santoshkrsah&theme=tokyonight" alt="Top languages" />
-<img width="32%" src="https://streak-stats.demolab.com/?user=santoshkrsah&theme=tokyonight&hide_border=true&card_width=340&card_height=200" alt="Contribution streak" />
+<img width="32.6%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santoshkrsah&theme=tokyonight" alt="GitHub stats" /><img width="0.8%" src="./assets/gap.svg" alt="" /><img width="32.6%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santoshkrsah&theme=tokyonight" alt="Top languages" /><img width="0.8%" src="./assets/gap.svg" alt="" /><img width="32.6%" src="https://streak-stats.demolab.com/?user=santoshkrsah&theme=tokyonight&hide_border=true&card_width=340&card_height=200" alt="Contribution streak" />
 </p>
 
 </div>
