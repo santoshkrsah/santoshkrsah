@@ -10,15 +10,11 @@
 <a href="https://linkedin.com/in/santoshkrsah"><img src="./assets/linkedin.svg" width="190" alt="LinkedIn" /></a>
 <a href="mailto:info@santoshkr.in"><img src="./assets/email.svg" width="190" alt="Email info@santoshkr.in" /></a>
 
-<br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=santoshkrsah&label=PROFILE+VIEWS&color=7c3aed&style=flat-square)
-
 </div>
 
 <p align="center"><img width="340" src="./assets/h-about.svg" alt="About Me" /></p>
 
-<img align="right" width="240" alt="Coding" src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif" />
+<img align="right" width="300" alt="Animated automated test run" src="./assets/test-run.svg" />
 
 I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual checks into fast, dependable automated tests.
 
@@ -49,13 +45,16 @@ I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual check
 
 <div align="center">
 
-<img width="665" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santoshkrsah&theme=tokyonight" alt="Contribution overview" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santoshkrsah&theme=tokyonight" alt="Contribution overview" />
 
-<img width="330" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santoshkrsah&theme=tokyonight" alt="GitHub stats" />
-<img width="330" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santoshkrsah&theme=tokyonight" alt="Top languages" />
-
-<img width="400" src="https://streak-stats.demolab.com/?user=santoshkrsah&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<p align="center">
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santoshkrsah&theme=tokyonight" alt="GitHub stats" />
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santoshkrsah&theme=tokyonight" alt="Top languages" />
+<img width="32%" src="https://streak-stats.demolab.com/?user=santoshkrsah&theme=tokyonight&hide_border=true&card_width=340&card_height=200" alt="Contribution streak" />
+</p>
 
 </div>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=santoshkrsah&label=Profile+views&color=1e3a8a&style=flat" alt="Profile views" /></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=80&section=footer" alt="" />
