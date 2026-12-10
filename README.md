@@ -34,10 +34,10 @@ I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual check
 
 <div align="center">
 
-<a href="https://github.com/santoshkrsah/My-Portfolio-Website-Open-Source"><img width="330" src="./assets/p-portfolio.svg" alt="Portfolio Website" /></a>
-<a href="https://github.com/santoshkrsah/Neura"><img width="330" src="./assets/p-neura.svg" alt="Neura" /></a><br/>
+<a href="https://github.com/santoshkrsah/playwright-java-framework"><img width="330" src="./assets/p-playwright.svg" alt="Playwright + Java test automation framework" /></a>
+<a href="https://github.com/santoshkrsah/My-Portfolio-Website-Open-Source"><img width="330" src="./assets/p-portfolio.svg" alt="Portfolio Website" /></a><br/>
+<a href="https://github.com/santoshkrsah/Neura"><img width="330" src="./assets/p-neura.svg" alt="Neura" /></a>
 <a href="https://github.com/santoshkrsah/Online-Storage-Drive"><img width="330" src="./assets/p-drive.svg" alt="Online Storage Drive" /></a>
-<a href="https://github.com/santoshkrsah/MyFirstJavaCode"><img width="330" src="./assets/p-java.svg" alt="My First Java Code" /></a>
 
 </div>
 

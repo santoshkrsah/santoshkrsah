@@ -88,7 +88,7 @@ Save-Svg $name @"
 New-Card "p-portfolio" "#7c3aed" "#ec4899" "Portfolio Website"    "My open-source personal" "portfolio website."     "JavaScript" "#f1e05a"
 New-Card "p-neura"     "#0a66c2" "#38bdf8" "Neura"                "A simple, friendly spin" "on &quot;learn&quot;."  "EJS"        "#a91e50"
 New-Card "p-drive"     "#0d9488" "#2dd4bf" "Online Storage Drive" "A working online drive," "built for learning."    "PHP"        "#8993be"
-New-Card "p-java"      "#ea580c" "#fbbf24" "My First Java Code"   "Java examples for"       "learning and practice." "Java"       "#b07219"
+New-Card "p-playwright" "#16a34a" "#4ade80" "Playwright Framework" "UI and API test automation" "with TestNG and GitHub Actions." "Java"  "#b07219"
 
 # ===================== TEST RUN ANIMATION (About Me) =====================
 function Anim($start) {
