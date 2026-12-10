@@ -1,48 +1,77 @@
-<!-- 1. https://gprm.itsvg.in/ 
-2. https://profile-readme-generator.com/
-3. https://rahuldkjain.github.io/gh-profile-readme-generator/
-4. https://profilinator.rishav.dev/ -->
-![MasterHead](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*URVbNQirYASEkRkZPRSv4A.gif)
-<h1 align="center">Hi 👋, I'm Santosh Kumar Sah</h1>
-<h3 align="center">A Passionate QA Automation Test Engineer</h3>
-<br/>
-<img align="right" alt="Coding" width="370"  src ="https://camo.githubusercontent.com/5046cb083418fd1922b7f5990e594c3bb06f5d87e5516cd8839ae0aa48b3aec4/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966">
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Santosh%20Kumar%20Sah&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=QA%20Automation%20Test%20Engineer%20%7C%20SDET&descSize=18&descAlignY=57&animation=fadeIn" alt="Santosh Kumar Sah - QA Automation Test Engineer" />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile;I+automate+tests+so+releases+stay+reliable;Selenium+%7C+Java+%7C+Postman+%7C+Jenkins" alt="Typing intro" />
+
 <br/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=santoshkrsah&label=Profile%20views&color=04b928&style=flat" alt="santoshkrsah" /> </p>
+<a href="https://santoshkr.in"><img src="./assets/portfolio.svg" width="236" alt="My Portfolio - santoshkr.in" /></a>
+<a href="https://linkedin.com/in/santoshkrsah"><img src="./assets/linkedin.svg" width="236" alt="LinkedIn" /></a>
+<a href="mailto:info@santoshkr.in"><img src="./assets/email.svg" width="236" alt="Email info@santoshkr.in" /></a>
 
-- 🔭 I’m currently working on **QA Automation**
+<br/><br/>
 
-- 💬 Ask me about **Software Development Engineer in Test**
+![Profile views](https://komarev.com/ghpvc/?username=santoshkrsah&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge)
 
-- 📫 How to reach me **info@santoshkr.in**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/santoshkrsah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="santoshkrsah" height="30" width="40" /></a>
-<a href="mailto:info@santoshkr.in" target="blank"><img align="center" src="https://cdn.worldvectorlogo.com/logos/paubox.svg" alt="santoshkrsah" height="30" width="40" /></a>
-</p>
+<p align="center"><img src="./assets/h-about.svg" alt="About Me" /></p>
 
+<img align="right" width="320" alt="Coding" src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.selenium.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/></a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a><a href="https://www.jenkins.io" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a><a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/></a>
-<a href="http://browserstack.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/browserstack.svg" alt="Browserstack" width="40" height="40"/></a><a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/adobe-photoshop-2.svg" alt="photoshop" width="40" height="40"/></a>
-</p>
+I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual checks into fast, dependable automated tests.
 
+- 🔭 Currently working on **QA Automation**
+- 🧪 Focus: **UI automation, API testing and CI pipelines**
+- 🌐 I also build web projects with **PHP and JavaScript**
+- 💬 Ask me about **SDET (Software Development Engineer in Test)**
+- 📫 Reach me at **info@santoshkr.in**
 
+<br clear="right"/>
 
-<p><img align="center" width="350" src="https://github-readme-stats.vercel.app/api/top-langs?username=santoshkrsah&show_icons=true&theme=dark&text_color=51e17c&locale=en&layout=compact" alt="santoshkrsah" /></p>
+<p align="center"><img src="./assets/h-tech.svg" alt="Tech Stack" /></p>
 
-<p><img align="left" width="400" src="https://github-readme-streak-stats.herokuapp.com/?user=santoshkrsah&theme=dark" alt="santoshkrsah" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=santoshkrsah&show_icons=true&theme=radical&locale=en" alt="santoshkrsah" /></p>
+**Test Automation & API**
 
+<img src="https://skillicons.dev/icons?i=selenium,postman,jenkins" alt="Selenium, Postman, Jenkins" />
+<br/>
+<img src="https://img.shields.io/badge/BrowserStack-F69D45?style=for-the-badge&logo=browserstack&logoColor=white" alt="BrowserStack" />
 
+**Languages & Database**
 
+<img src="https://skillicons.dev/icons?i=java,python,ruby,js,php,mysql" alt="Java, Python, Ruby, JavaScript, PHP, MySQL" />
 
+**Tools**
 
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,ps" alt="Git, GitHub, VS Code, IntelliJ IDEA, Photoshop" />
+
+</div>
+
+<p align="center"><img src="./assets/h-projects.svg" alt="Featured Projects" /></p>
+
+<div align="center">
+
+<a href="https://github.com/santoshkrsah/My-Portfolio-Website-Open-Source"><img width="49%" src="./assets/p-portfolio.svg" alt="Portfolio Website" /></a>
+<a href="https://github.com/santoshkrsah/Neura"><img width="49%" src="./assets/p-neura.svg" alt="Neura" /></a>
+<a href="https://github.com/santoshkrsah/Online-Storage-Drive"><img width="49%" src="./assets/p-drive.svg" alt="Online Storage Drive" /></a>
+<a href="https://github.com/santoshkrsah/MyFirstJavaCode"><img width="49%" src="./assets/p-java.svg" alt="My First Java Code" /></a>
+
+</div>
+
+<p align="center"><img src="./assets/h-stats.svg" alt="GitHub Analytics" /></p>
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santoshkrsah&theme=tokyonight" alt="Contribution overview" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santoshkrsah&theme=tokyonight" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santoshkrsah&theme=tokyonight" alt="Top languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=santoshkrsah&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=120&section=footer" alt="" />

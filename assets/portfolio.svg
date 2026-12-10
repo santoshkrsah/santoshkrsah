@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="84" viewBox="0 0 236 84" role="img" aria-label="My Portfolio - santoshkr.in">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="box"><rect x="6" y="6" width="224" height="72" rx="18"/></clipPath>
+    <filter id="blur" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect x="10" y="11" width="216" height="66" rx="18" fill="url(#bg)" opacity="0.55" filter="url(#blur)">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="6" y="6" width="224" height="72" rx="18" fill="url(#bg)"/>
+  <g clip-path="url(#box)">
+    <rect x="-90" y="0" width="60" height="84" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-90;300;300" keyTimes="0;0.35;1" dur="4s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="6.75" y="6.75" width="222.5" height="70.5" rx="17.5" fill="none" stroke="#fff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <g transform="translate(6,6)"><circle cx="36" cy="36" r="22" fill="#fff" fill-opacity="0.18"/><g fill="none" stroke="#fff" stroke-width="2"><circle cx="36" cy="36" r="11"/><ellipse cx="36" cy="36" rx="5" ry="11"/><path d="M25 36h22"/></g></g>
+  <text x="74" y="39" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">My Portfolio</text>
+  <text x="74" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#fff" fill-opacity="0.85">santoshkr.in</text>
+  <path d="M206 36l7 6-7 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+</svg>
