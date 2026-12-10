@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=170&section=header&text=Santosh%20Kumar%20Sah&fontSize=36&fontColor=ffffff&fontAlignY=36&desc=QA%20Automation%20Test%20Engineer%20%7C%20SDET&descSize=15&descAlignY=57&animation=fadeIn" alt="Santosh sdsdsdssKumar Sah - QA Automation Test Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=170&section=header&text=Santosh%20Kumar%20Sah&fontSize=36&fontColor=ffffff&fontAlignY=36&desc=QA%20Automation%20Test%20Engineer%20%7C%20SDET&descSize=15&descAlignY=57&animation=fadeIn" alt="Santosh Kumar Sah - QA Automation Test Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile;I+automate+tests+so+releases+stay+reliable;Selenium+%7C+Java+%7C+Postman+%7C+Jenkins" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile;I+automate+tests+so+releases+stay+reliable;Selenium+%7C+Playwright+%7C+Java+%7C+DBMS+%7C+Postman+%7C+Jenkins" alt="Typing intro" />
 
 <br/>
 
@@ -28,7 +28,7 @@ I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual check
 
 <p align="center"><img width="340" src="./assets/h-tech.svg" alt="Tech Stack" /></p>
 
-<p align="center"><img width="665" src="./assets/tech-stack.svg" alt="Test automation: Selenium, Postman, Jenkins, BrowserStack. Languages and database: Java, Python, Ruby, JavaScript, PHP, MySQL. Tools: Git, GitHub, VS Code, IntelliJ IDEA, Photoshop." /></p>
+<p align="center"><img width="665" src="./assets/tech-stack.svg" alt="Test automation: Selenium, Playwright, DBMS, Postman, Jenkins, BrowserStack. Languages and database: Java, Python, Ruby, JavaScript, PHP, MySQL. Tools: Git, GitHub, VS Code, IntelliJ IDEA, Photoshop." /></p>
 
 <p align="center"><img width="340" src="./assets/h-projects.svg" alt="Featured Projects" /></p>
 
