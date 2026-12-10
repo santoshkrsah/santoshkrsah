@@ -28,7 +28,7 @@ I'm a **QA Automation Test Engineer** who enjoys turning repetitive manual check
 
 <p align="center"><img width="340" src="./assets/h-tech.svg" alt="Tech Stack" /></p>
 
-<p align="center"><img width="665" src="./assets/tech-stack.svg" alt="Test automation: Selenium, Playwright, DBMS, Postman, Jenkins, BrowserStack. Languages and database: Java, Python, Ruby, JavaScript, PHP, MySQL. Tools: Git, GitHub, VS Code, IntelliJ IDEA, Photoshop." /></p>
+<p align="center"><img width="665" src="./assets/tech-stack.svg" alt="Test automation: Selenium, Playwright, DBMS, Postman, Jenkins, BrowserStack. Languages and database: Java, Python, Ruby, JavaScript, PHP, MySQL. Tools: Claude, VS Code, GitHub Copilot, Jira, Git, GitHub." /></p>
 
 <p align="center"><img width="340" src="./assets/h-projects.svg" alt="Featured Projects" /></p>
 
